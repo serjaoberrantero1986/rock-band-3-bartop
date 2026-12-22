@@ -1,0 +1,11 @@
+﻿ID;Descrição;Quantidade;Medida bruta 1 (mm);Medida bruta 2 (mm);Espessura (mm);Face externa final (mm);Observação
+A;Laterais;2;1480;340;15;Perfil de 10 pontos;Recortar conforme a página 2.
+B;Fundo traseiro;1;1480;970;15;1.480 × 970;Inteiro, entre as laterais.
+C;Base inferior;1;970;145;15;970 × 145;Do fundo até a frente vertical.
+D;Frente vertical inferior;1;970;92;15;970 × 85;Topo em meia-esquadria com E.
+E;Painel do alto-falante;1;970;432;15;970 × 425;Chanfros embaixo e em cima.
+F;Tampo dos microfones;1;970;325;15;970 × 325;Inteiro, sobre E e as duas divisórias.
+G;Moldura da tela;1;970;710;15;970 × 704,0;Dois chanfros paralelos.
+H;Piso e teto do letreiro;2;970;240;15;970 × 240;Piso em Z = 1.200 e teto em Z = 1.465.
+I;Frente do letreiro;1;970;250;15;970 × 250;Entre as duas peças H.
+J;Divisórias da câmara;2;470;310;15;Perfil de 5 pontos;Ver página 6. Testar o encaixe a seco.

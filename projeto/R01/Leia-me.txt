@@ -1,0 +1,16 @@
+ROCK BAND 3   /   BARTOP   /   R01
+MDF de 15 mm, unidade em milímetros. Confira a espessura real antes de cortar.
+
+Cada DXF contém um único contorno fechado na escala 1:1. Importe em mm.
+A_Lateral_2x.dxf – faça duas laterais espelhadas, cada uma com 340 × 1.480 mm.
+J_Divisoria_2x.dxf – faça duas divisórias, cada uma com 308,44 × 470 mm.
+A origem de cada perfil fica no canto traseiro inferior da peça.
+Confira os tamanhos após importar. Os contornos são os limites finais das peças.
+O operador deve compensar a ferramenta pelo lado externo e conferir os cantos internos do perfil A.
+Os arquivos não contêm trajetórias, recortes de equipamentos ou furações.
+
+Cortes_MDF15.csv contém os 13 retângulos brutos agrupados em dez tipos de peças.
+A e J já constam na lista. Use os DXF para dar forma a esses retângulos.
+Para os chanfros de D, E e G, consulte a página 4 do PDF incluído.
+O mapa considera chapa sem sentido de veio. O plano não inclui ferragens ou fixação de parede.
+Valide os componentes e o volume líquido antes de fechar a câmara.

@@ -1,0 +1,16 @@
+Grupo;Item;Quantidade prevista;Unidade;Preço unitário previsto (R$);Frete previsto (R$);Total previsto (R$);Total real (R$);Prazo;Data da cotação;Situação
+Marcenaria;Chapa de MDF de 15 mm de 2750 x 1850;1;chapa;;;;;;;Estimativa R01
+Marcenaria;MDF de 15 mm de 1000 x 600;1;retalho;;;;;;;Estimativa R01
+Marcenaria;Corte, chanfros e usinagem;1;serviço;;;;;;;A cotar
+Marcenaria;Reforços, ferragens, adesivo e vedação;1;conjunto;;;;;;;A dimensionar
+Áudio;Falante e grade;1;conjunto;;;;;;;Verificar disponibilidade
+Áudio;Mixer e controles;1;conjunto;;;;;;;Verificar disponibilidade
+Áudio;Microfones e suportes;4;conjunto;;;;;;;Verificar disponibilidade
+Áudio;Amplificação e acessórios;1;conjunto;;;;;;;A definir
+Vídeo;Tela e suporte;1;conjunto;;;;;;;Verificar disponibilidade
+Vídeo;Reprodutor;1;unidade;;;;;;;A definir
+Integração;Iluminação, alimentação e cabos;1;conjunto;;;;;;;A dimensionar
+Acabamento;Guitarra e suporte;1;conjunto;;;;;;;Verificar disponibilidade
+Acabamento;Preparação, impressão e adesivagem;1;serviço;;;;;;;A cotar
+Instalação;Avaliação, apoio e montagem na parede;1;serviço;;;;;;;A cotar
+Instalação;Integração elétrica e testes;1;serviço;;;;;;;A cotar

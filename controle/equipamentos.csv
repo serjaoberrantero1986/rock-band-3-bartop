@@ -1,0 +1,16 @@
+ID;Item;Qtd. prevista;Referência ou hipótese R01;Dados a levantar em mm salvo indicação;Modelo ou opção;Medidas e valores;Fonte e data;Situação;Impacto
+AF01;Alto-falante;1;12 polegadas e meta de 40 L;Furo, aro, parafusos, profundidade, respiro, deslocamento em L, caixa recomendada, potência e impedância;;;;Pendente;E e J
+TV01;Tela;1;40 polegadas ilustrativas;Área visível, carcaça, massa, VESA, espessura, conectores e ventilação;;;;Pendente;G e B
+MX01;Mixer;1;À direita;Frente, recorte, profundidade com cabos, fixação e entradas simultâneas;;;;Pendente;E e J
+MI01;Microfones;4;Fileira central;Comprimento, diâmetros, conexão, receptor e alimentação;;;;Pendente;F e G
+SM01;Suportes para microfones;4;De superfície;Base, furação, profundidade e retirada;;;;Pendente;F
+GR01;Grade do falante;1;Central;Diâmetro externo, altura e parafusos;;;;Pendente;E
+CT01;Controles;2;Áreas circulares à esquerda;Função, diâmetro, corpo e conector;;;;Pendente;E e J
+AM01;Amplificação;;A definir;Dimensões, impedância admitida, potência, alimentação e ventilação;;;;Pendente;Eletrônica
+RP01;Reprodutor de karaokê;;A definir;Fonte de áudio e vídeo, interfaces, alimentação e medidas;;;;Pendente;Vídeo e som
+IL01;Iluminação e letreiro;;Arte com LEDs;Tipo, fonte, controle, espaço e difusão;;;;Pendente;H e I
+GT01;Guitarra e suporte;1;Lateral esquerda;Massa total, furação, folga lateral e retirada;;;;Pendente;A e apoio
+ST01;Suporte da tela;1;A definir;VESA, afastamento, carga, passagem dos cabos e acesso;;;;Pendente;B e G
+EL01;Energia e cabos;;A definir;Alimentação local, consumos, conectores, comprimentos e acessos;;;;Pendente;Integração
+PA01;Parede e apoio;;Montagem suspensa;Material, largura, altura, interferências, carga e solução do instalador;;;;Pendente;B e reforços
+CH01;Chapa e ferramenta;;MDF de 15 mm;Espessura real, área útil, serra, fresa, raio interno e bordas;;;;Pendente;Peças A a J
